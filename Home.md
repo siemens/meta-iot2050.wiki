@@ -1,1 +1,20 @@
-Welcome to the meta-iot2050 wiki!
+# Welcome to the meta-iot2050 wiki!
+
+- [List of tested devices](#list-of-tested-devices)
+  - [WLAN USB](#wlan-usb)
+  - [4G/LTE mPCIe Cards](#4glte-mpcie-cards)
+
+## List of tested devices
+
+### WLAN USB
+- EP-MS1558
+- EP-N8508GS
+- Edimax EW-7811Un
+
+
+### 4G/LTE mPCIe Cards
+- HUAWEI 909s-120p v2
+- Sierra MC7304
+- Sierra MC7455 LTE
+- SIMCom 7600E-H
+- Telit LE910-NA1
