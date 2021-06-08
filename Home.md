@@ -9,7 +9,7 @@
 ### WLAN USB
 - EP-MS1558
 - EP-N8508GS
-- Edimax EW-7811Un
+- Edimax EW-7811Un **V1**
 
 
 ### 4G/LTE mPCIe Cards
