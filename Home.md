@@ -2,6 +2,7 @@
 
 - [List of tested devices](#list-of-tested-devices)
   - [WLAN USB](#wlan-usb)
+  - [WLAN mPCIe Cards](#wlan-mpcie-cards)
   - [4G/LTE mPCIe Cards](#4glte-mpcie-cards)
 
 ## List of tested devices
@@ -11,6 +12,8 @@
 - EP-N8508GS
 - Edimax EW-7811Un **V1**
 
+### WLAN mPCIe Cards
+- Intel Dualband-Wireless-AC 7260
 
 ### 4G/LTE mPCIe Cards
 - HUAWEI 909s-120p v2
@@ -18,3 +21,4 @@
 - Sierra MC7455 LTE
 - SIMCom 7600E-H
 - Telit LE910-NA1
+
