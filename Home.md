@@ -2,6 +2,7 @@
 
 - [List of tested devices](#list-of-tested-devices)
   - [WLAN USB](#wlan-usb)
+  - [Bluetooth USB](#bluetooth-usb)
   - [WLAN mPCIe Cards](#wlan-mpcie-cards)
   - [4G/LTE mPCIe Cards](#4glte-mpcie-cards)
 
