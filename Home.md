@@ -5,12 +5,15 @@
   - [WLAN mPCIe Cards](#wlan-mpcie-cards)
   - [4G/LTE mPCIe Cards](#4glte-mpcie-cards)
 
-## List of tested devices
+## List of working devices
 
 ### WLAN USB
 - EP-MS1558
 - EP-N8508GS
 - Edimax EW-7811Un **V1**
+
+### Bluetooth USB
+- ASUS BT400
 
 ### WLAN mPCIe Cards
 - Intel Dualband-Wireless-AC 7260
