@@ -1,28 +1,70 @@
-# Welcome to the meta-iot2050 wiki!
+# **Welcome to the meta-iot2050 Wiki**
 
-- [List of tested devices](#list-of-tested-devices)
-  - [WLAN USB](#wlan-usb)
-  - [Bluetooth USB](#bluetooth-usb)
-  - [WLAN mPCIe Cards](#wlan-mpcie-cards)
-  - [4G/LTE mPCIe Cards](#4glte-mpcie-cards)
+## **List of tested devices:**
 
-## List of working devices
+The following tables show the out-of-the-box support of different extensions modules for the IOT2050. 
 
-### WLAN USB
-- EP-MS1558
-- EP-N8508GS
-- Edimax EW-7811Un **V1**
+- [Support of mPCIe cards](#support-of-mcpie)
+- [Support of USB](#support-of-USB)
 
-### Bluetooth USB
-- ASUS BT400
+If you wonder what PG1 and PG2 stands for, here is the explanation:
 
-### WLAN mPCIe Cards
-- Intel Dualband-Wireless-AC 7260
+- PG1:
+  - Basic: FS:01
+  - Advanced: FS:01, FS:02, FS:03
+- PG2:
+  - Basic: FS:02
+  - Advanced: FS:04
 
-### 4G/LTE mPCIe Cards
-- HUAWEI 909s-120p v2
-- Sierra MC7304
-- Sierra MC7455 LTE -> does not work out of the box. USB-mPCIE Adapter or taping pins needed - more info see [here](https://github.com/siemens/meta-iot2050/issues/109)
-- SIMCom 7600E-H
-- Telit LE910-NA1
+The chance is high that devices which are working on PG1 and marked as "not tested" for PG2, are also working on PG2.
 
+### Support of mPCIe cards
+
+| Functionality | Device                | PG1        | PG2        |
+| ------------- | --------------------- | ---------- | ---------- |
+| 3G/4G         | Huawei 909S-120 V2    | &#10003;   | &#10003;   |
+| 3G/4G         | Huawei ME909s-120     | &#10003;   | not tested |
+| 3G/4G         | Huawei ME909S-821     | &#10003;   | &#10003;   |
+| 3G/4G         | Qualcomm MC7304       | &#10003;   | &#10003;   |
+| 3G/4G         | Quectel EC20          | &#10003;   | &#10003;   |
+| 3G/4G         | Quectel EG25-G        | &#10003;   | not tested |
+| 3G/4G         | Sierra MC7430         | not tested | X          |
+| 3G/4G         | Simcom SIM7600E-H     | &#10003;   | not tested |
+| 3G/4G         | Simcom SIM7600G-H R2  | &#10003;   | not tested |
+| 3G/4G         | Simcom SIM7600SA-H    | &#10003;   | not tested |
+| 3G/4G         | Telit HE910-D         | &#10003;   | &#10003;   |
+| 3G/4G         | Telit LE910C1-WWX     | X          | not tested |
+| 3G/4G         | Telit LE910C4-EU      | X          | not tested |
+| 3G/4G         | Telit LE910C4-WWX     | X          | not tested |
+| 3G/4G         | Telit LE910-EU V2     | &#10003;   | not tested |
+| 3G/4G         | Telit LE910-NA1       | &#10003;   | not tested |
+| 3G/4G         | ZTE FDD LTE ME3760 V2 | X          | not tested |
+| WIFI          | Atheros AR9462        | &#10003;   | &#10003;   |
+| WIFI          | BCM4329 (Chipset)     | &#10003;   | &#10003;   |
+| WIFI          | BCM9432 (Chipset)     | &#10003;   | &#10003;   |
+| WIFI          | Intel AC6235          | &#10003;   | &#10003;   |
+| WIFI          | Intel AC7260          | &#10003;   | &#10003;   |
+| WIFI          | Intel AC9260 NGW M.2  | X          | &#10003;   |
+| WIFI          | Intel AX200 NGW M.2   | not tested | &#10003;   |
+| WIFI          | Intel AX210 NGW M.2   | not tested | X          |
+| WIFI          | Intel N135            | &#10003;   | &#10003;   |
+
+### Support of USB
+
+| Device ID | Functionality  | Device                | PG1        | PG2        |
+| --------- | -------------- | --------------------- | ---------- | ---------- |
+|           | USB Adapter    | USB -> RJ45 adapter   | not tested | &#10003;   |
+| 0403:6015 | USB Adapter    | USB -> RS232 adapter  | &#10003;   | &#10003;   |
+| 0a12:0001 | USB BT         | CSR4.0 CSR8510        | &#10003;   | &#10003;   |
+|           | USB BT         | CSR4.0 Dongle         | not tested | &#10003;   |
+|           | USB BT         | ORICO BT4.0           | &#10003;   | not tested |
+|           | USB BT         | ORICO BTA-403         | &#10003;   | not tested |
+| 0a12:0001 | USB BT         | ORICO CSR8510         | &#10003;   | &#10003;   |
+| 0a12:0001 | USB BT         | SAMZHE SZ-666 CSR8510 | &#10003;   | &#10003;   |
+|           | USB CD/DVD     | ASUS SDR-08B1-U       | &#10003;   | &#10003;   |
+| 047f:c025 | USB Sound Card | Plantronics 300DA     | &#10003;   | &#10003;   |
+| 7392:7811 | USB WIFI       | Edimax EW-7811UN V1   | &#10003;   | &#10003;   |
+|           | USB WIFI       | Edimax EW-7811UN V2   | X          | X          |
+|           | USB WIFI       | Edup EP-MS1558        | &#10003;   | &#10003;   |
+|           | USB WIFI       | Edup EP-N8508GS       | &#10003;   | &#10003;   |
+| 2001:331b | USB WIFI       | D-Link DWA-121        | X          | X          |
