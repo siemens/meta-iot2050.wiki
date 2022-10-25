@@ -35,10 +35,9 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | 3G/4G         | Telit HE910-D         | &#10003;   | &#10003;   |
 | 3G/4G         | Telit LE910C1-WWX     | X          | not tested |
 | 3G/4G         | Telit LE910C4-EU      | X          | not tested |
-| 3G/4G         | Telit LE910C4-WWX     | X          | not tested |
+| 3G/4G         | Telit LE910C4-WWX     | X          | &#10003;   |
 | 3G/4G         | Telit LE910-EU V2     | &#10003;   | not tested |
 | 3G/4G         | Telit LE910-NA1       | &#10003;   | not tested |
-| 3G/4G         | Telit LE910C4-WWXD    | not tested | &#10003;   |
 | 3G/4G         | ZTE FDD LTE ME3760 V2 | X          | not tested |
 | WIFI          | Atheros AR9462        | &#10003;   | &#10003;   |
 | WIFI          | BCM4329 (Chipset)     | &#10003;   | &#10003;   |
