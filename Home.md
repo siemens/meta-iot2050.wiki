@@ -63,8 +63,12 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | 0a12:0001 | USB BT         | SAMZHE SZ-666 CSR8510 | &#10003;   | &#10003;   |
 |           | USB CD/DVD     | ASUS SDR-08B1-U       | &#10003;   | &#10003;   |
 | 047f:c025 | USB Sound Card | Plantronics 300DA     | &#10003;   | &#10003;   |
+| 148f:5572 | USB WIFI       | ASHATA TX N600        | &#10003;   | &#10003;   |
+| 2001:331b | USB WIFI       | D-Link DWA-121        | X          | X          |
 | 7392:7811 | USB WIFI       | Edimax EW-7811UN V1   | &#10003;   | &#10003;   |
 |           | USB WIFI       | Edimax EW-7811UN V2   | X          | X          |
 |           | USB WIFI       | Edup EP-MS1558        | &#10003;   | &#10003;   |
 |           | USB WIFI       | Edup EP-N8508GS       | &#10003;   | &#10003;   |
-| 2001:331b | USB WIFI       | D-Link DWA-121        | X          | X          |
+| 148f:5572 | USB WIFI       | Medion VEZZY200       | &#10003;   | &#10003;   |
+| 148f:5572 | USB WIFI       | RALINK RT5572 (chip)  | &#10003;   | &#10003;   |
+
