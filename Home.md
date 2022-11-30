@@ -13,8 +13,8 @@ If you wonder what PG1 and PG2 stands for, here is the explanation:
   - Basic: FS:01
   - Advanced: FS:01, FS:02, FS:03
 - PG2:
-  - Basic: FS:02
-  - Advanced: FS:04
+  - Basic: FS:02, FS:03
+  - Advanced: FS:04, FS:05
 
 The chance is high that devices which are working on PG1 and marked as "not tested" for PG2, are also working on PG2.
 
