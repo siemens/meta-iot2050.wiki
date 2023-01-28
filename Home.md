@@ -1,13 +1,10 @@
 # **Welcome to the meta-iot2050 Wiki**
 
-## **List of tested devices:**
+## **Device Variants (PGx) and Functional States (FS)**
 
-The following tables show the out-of-the-box support of different extensions modules for the IOT2050. 
+Please refer to https://support.industry.siemens.com/forum/de/en/posts/overview-about-fs-states-of-iot2050/273280/?page=0&pageSize=10.
 
-- [Support of mPCIe cards](#support-of-mcpie)
-- [Support of USB](#support-of-USB)
-
-If you wonder what PG1 and PG2 stands for, here is the explanation:
+TL;DR:
 
 - PG1:
   - Basic: FS:01
@@ -15,6 +12,13 @@ If you wonder what PG1 and PG2 stands for, here is the explanation:
 - PG2:
   - Basic: FS:02, FS:03
   - Advanced: FS:04, FS:05
+
+## **List of tested devices:**
+
+The following tables show the out-of-the-box support of different extensions modules for the IOT2050. 
+
+- [Support of mPCIe cards](#support-of-mcpie)
+- [Support of USB](#support-of-USB)
 
 The chance is high that devices which are working on PG1 and marked as "not tested" for PG2, are also working on PG2.
 
