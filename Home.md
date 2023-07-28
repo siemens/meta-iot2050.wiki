@@ -53,6 +53,16 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | WIFI          | Intel AX210 NGW M.2   | not tested | X          |
 | WIFI          | Intel N135            | &#10003;   | &#10003;   |
 
+### Support of M.2 cards
+| Functionality | Device                              | Device ID  | key        | M2         |
+| ------------- | ----------------------------------- | ---------- | ---------- | ---------- |
+| 5G            | Quectel RM500Q-CN                   | 2c7c:0800  | M.2-B key  | &#10003;   |
+| 5G            | Quectel RM500Q-GL                   | 2c7c:0800  | M.2-B key  | &#10003;   |
+| 4G            | Huawei ME936                        |            | M.2-B key  | &#10003;   |
+| SSD           | Western Digital SN520 NVME          |            | M.2-B key  | &#10003;   |
+| SSD           | ThinkLife ST8000 NVME M.2 2242 256G |            | M.2-B key  | &#10003;   |
+| WIFI&BT       | Intel AX200                         | 8087:0029  | M.2-E key  | &#10003;   |
+
 ### Support of USB
 
 | Device ID | Functionality  | Device                | PG1        | PG2        |
