@@ -31,7 +31,7 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | 3G/4G         | Huawei ME909S-821     | &#10003;   | &#10003;   |
 | 3G/4G         | Qualcomm MC7304       | &#10003;   | &#10003;   |
 | 3G/4G         | Quectel EC20          | &#10003;   | &#10003;   |
-| 3G/4G         | Quectel EG25-G        | &#10003;   | not tested |
+| 3G/4G         | Quectel EG25-G        | &#10003;   | &#10003;   |
 | 3G/4G         | Sierra MC7430         | not tested | X          |
 | 3G/4G         | Simcom SIM7600E-H     | &#10003;   | not tested |
 | 3G/4G         | Simcom SIM7600G-H R2  | &#10003;   | not tested |
@@ -42,6 +42,10 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | 3G/4G         | Telit LE910C4-WWX     | X          | &#10003;   |
 | 3G/4G         | Telit LE910-EU V2     | &#10003;   | not tested |
 | 3G/4G         | Telit LE910-NA1       | &#10003;   | not tested |
+| 3G/4G         | Telit LE910C4-NF      | not tested | &#10003;   |
+| 3G/4G         | Telit LE910C4-CN      | not tested | &#10003;   |
+| 3G/4G         | Telit FN990A28        | not tested | &#10003;   |
+| 3G/4G         | FIBOCOM L610-CN-62    | not tested | &#10003;   |
 | 3G/4G         | ZTE FDD LTE ME3760 V2 | X          | not tested |
 | WIFI          | Atheros AR9462        | &#10003;   | &#10003;   |
 | WIFI          | BCM4329 (Chipset)     | &#10003;   | &#10003;   |
