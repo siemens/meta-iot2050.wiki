@@ -44,7 +44,6 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | 3G/4G         | Telit LE910-NA1       | &#10003;   | not tested |
 | 3G/4G         | Telit LE910C4-NF      | not tested | &#10003;   |
 | 3G/4G         | Telit LE910C4-CN      | not tested | &#10003;   |
-| 3G/4G         | Telit FN990A28        | not tested | &#10003;   |
 | 3G/4G         | FIBOCOM L610-CN-62    | not tested | &#10003;   |
 | 3G/4G         | ZTE FDD LTE ME3760 V2 | X          | not tested |
 | WIFI          | Atheros AR9462        | &#10003;   | &#10003;   |
@@ -62,6 +61,7 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | ------------- | ----------------------------------- | ---------- | ---------- | ---------- |
 | 5G            | Quectel RM500Q-CN                   | 2c7c:0800  | M.2-B key  | &#10003;   |
 | 5G            | Quectel RM500Q-GL                   | 2c7c:0800  | M.2-B key  | &#10003;   |
+| 5G            | Telit FN990A28                      |            | M.2-B key  | &#10003;   |
 | 4G            | Huawei ME936                        |            | M.2-B key  | &#10003;   |
 | SSD           | Western Digital SN520 NVME          |            | M.2-B key  | &#10003;   |
 | SSD           | ThinkLife ST8000 NVME M.2 2242 256G |            | M.2-B key  | &#10003;   |
