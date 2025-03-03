@@ -90,3 +90,12 @@ The chance is high that devices which are working on PG1 and marked as "not test
 | 148f:5572 | USB WIFI       | Medion VEZZY200       | &#10003;   | &#10003;   |
 | 148f:5572 | USB WIFI       | RALINK RT5572 (chip)  | &#10003;   | &#10003;   |
 
+## Support for the Hailo8 AI Card
+
+The full stack of the Hailo8 AI Card has been thoroughly tested and is fully
+supported on meta-iot2050. All features work well, including Python
+applications, C++ applications, and Tappas applications with GStreamer.
+This makes it an excellent choice for any AI practices you may have.
+
+For more details, please refer to the
+[meta-hailo README](https://github.com/siemens/meta-iot2050/blob/master/meta-hailo/README.md).
