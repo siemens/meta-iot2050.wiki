@@ -22,6 +22,10 @@ The following tables show the out-of-the-box support of different extensions mod
 
 The chance is high that devices which are working on PG1 and marked as "not tested" for PG2, are also working on PG2.
 
+**ℹ️ Note**:  
+*Recent Quectel firmware/hardware changes have created incompatibilities with ModemManager, causing previously supported Quectel cards to no longer work properly with IOT2050 when using the default ModemManager. For optimal compatibility, consider using QConnect Manager or verify specific firmware versions compatible with ModemManager before deployment. Quectel recommends using their proprietary QConnect Manager instead of ModemManager for their cellular modules. Consult Quectel's documentation for detailed compatibility information.*
+
+
 ### Support of mPCIe cards
 
 | Functionality | Device                | PG1        | PG2        |
