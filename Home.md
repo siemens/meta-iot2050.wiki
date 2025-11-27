@@ -15,14 +15,14 @@ TL;DR:
 
 ## **List of tested devices:**
 
-The following tables show the out-of-the-box support of different extensions modules for the IOT2050. 
+The following tables show the out-of-the-box support of different extensions modules for the IOT2050.
 
 - [Support of mPCIe cards](#support-of-mcpie)
 - [Support of USB](#support-of-USB)
 
 The chance is high that devices which are working on PG1 and marked as "not tested" for PG2, are also working on PG2.
 
-**ℹ️ Note**:  
+**ℹ️ Note**:
 *Recent Quectel firmware/hardware changes have created incompatibilities with ModemManager, causing previously supported Quectel cards to no longer work properly with IOT2050 when using the default ModemManager. For optimal compatibility, consider using QConnect Manager or verify specific firmware versions compatible with ModemManager before deployment. Quectel recommends using their proprietary QConnect Manager instead of ModemManager for their cellular modules. Consult Quectel's documentation for detailed compatibility information.*
 
 
@@ -102,4 +102,4 @@ C++ applications, and Tappas applications with GStreamer. This makes it
 an excellent choice for any AI practices you may have.
 
 For more details, please refer to the
-[meta-hailo README](https://github.com/siemens/meta-iot2050/blob/master/meta-hailo/README.md).
+[Hailo8 AI Card](./Hailo8).
