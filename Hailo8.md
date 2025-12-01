@@ -1,5 +1,10 @@
 # Support for Hailo8 AI Card
 
+>Note:
+>
+> Building HailoRT packages from source is not currently supported.
+>
+> Use this document to install Hailo packages on the IoT2050.
 
 The following configurations are supported and recommended for achieving optimal
 performance with the Hailo8 AI Card:
