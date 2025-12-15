@@ -161,7 +161,7 @@ For more information about Hailo, please refer to the
 
   >**Note**
   >
-  >This example needs desktop environment, please follow `Install Desktop <https://github.com/siemens/meta-iot2050/wiki/Desktop>`_ to install desktop environment before running example.
+  >This example needs desktop environment, please follow [Install Desktop](https://github.com/siemens/meta-iot2050/wiki/Desktop) to install desktop environment before running example.
   >
   >For IOT2050 SM users, you also need to install a remote desktop tool to access the device via remote desktop (the IOT2050 SM has no physical display interface).
 
