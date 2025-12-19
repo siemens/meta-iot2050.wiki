@@ -13,3 +13,5 @@ IOT2050 SM | 6ES7647-0CA00-1AA2 | [SiePortal](https://support.industry.siemens.c
 We recommend using the released versions with V-Tags rather than the master branch, as only the tagged releases have undergone comprehensive system testing.
 
 For more IoT2050 devices technical details, please refer to [IoT2050 Operating Instructions](https://support.industry.siemens.com/cs/us/en/view/109974073)
+
+If you need more official technical support from Siemens, please visit  [SiePortal IoT2050 Forum](https://sieportal.siemens.com/en-us/support/forum/topics/309?cl=en)
