@@ -20,3 +20,28 @@ We recommend using the released versions with V-Tags rather than the master bran
 
 Below is videos list from Siemens 1847, but only available in Chinese, and registration is requested.
 * [西门子1847工业学习平台](https://1847.siemens.com.cn/search/index?keyword=Iot2050)
+
+## Why does the IoT2050 Example Image prohibit "pip install"?
+
+The IoT2050 Example Image is developed based on Debian Linux. pip is not pre-integrated in the Example Image. If users manually install pip and execute pip install, they will encounter an error message. The core message is:
+
+```bash
+error: externally-managed-environment
+hint: See PEP 668
+```
+
+The reason behind this is since Debian 12(with Python 3.11+):
+- System Python = critical OS component
+- If pip arbitrarily writes to /usr/lib/python3.x  → it may break apt, system tools, and upgrade paths
+
+So Debian directly blocks:
+
+- pip install xxx
+- pip3 install xxx
+
+Only two methods are allowed:
+
+- apt install python3-xxx (xxx refers to official Debian packages)
+- python3 -m venv (recommended)
+
+IoT2050 fully adopts this Debian strategy.
