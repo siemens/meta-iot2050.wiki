@@ -16,13 +16,18 @@ We recommend using the released versions with V-Tags rather than the master bran
 * If you want to purchase IoT2050, please visit  [Siemens Industrial Mall](https://sieportal.siemens.com/en-us/products-services/10373416?tree=CatalogTree)
 , contact Siemens sales & partners. 中国用户也可访问 [西门子官方商城](https://mall.siemens.com.cn/pcweb/listSearch?frontCategoryUuid=c0c666a56ec74a77abc6d1ad0d9f94cc&lvUuid1=8714645080b64156be820f889ae8ca45&lvUuid2=d2495c03037f4036979fcc220d7ab086)
 
+## [IoT2050 Quick Install Guide](https://cache.industry.siemens.com/dl/dl-media/251/109963251/att_1295774/s1/IOT2050_HTML_QIG_V2.0/start.html?lang=en#/)
+
+## [IoT2050 Operating Instructions](https://support.industry.siemens.com/cs/de/en/view/109974073)
+
+## [IoT2050 Secure Boot Operating Instructions](https://support.industry.siemens.com/cs/de/en/view/109963260)
+
 ## Where to find IoT2050 introduction and learning videos? 
 
 Below is videos list from Siemens 1847, but only available in Chinese, and registration is requested.
 * [西门子1847工业学习平台](https://1847.siemens.com.cn/search/index?keyword=Iot2050)
 
 ## Why does the IoT2050 Example Image prohibit "pip install"?
-
 The IoT2050 Example Image is developed based on Debian Linux. pip is not pre-integrated in the Example Image. If users manually install pip and execute pip install, they will encounter an error message. The core message is:
 
 ```bash
